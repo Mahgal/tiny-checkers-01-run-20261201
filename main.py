@@ -1,1 +1,114 @@
-import zlib,base64;exec(zlib.decompress(base64.b85decode(b'c-o~I+iu&q^4(vd;|GI`sMJ#2B$Z49>unY(+;oeDTQ6X^g>Jr7k|j&@E%o->&kQNqa+>Y#=_y)^91drOb0@n<vNRXkmm*!Vv|z=)VCy`N7v5zauGV288ozMTW^HD%4!dEd$;@lkrp^N&Pn`Gg)0n2Yw$c_$Eq9l*kX%{RZfH51@>Q>AF|ul1(F;o_IBS`(@zTw*a2b$a#`#1i9c?kytS-;H{H5kD0~}9r9L7bcwW&cY#FzpD5aWiHV4d6|IOn`Acgb~&U90uZ`5NaP?YOU6yRJagd0&atxgZJ9nX(&WN_8COFw7}6ZfWCzi**)<<N-F6!}rwr$jz5+XUNSq{&7BVVs^Wr1H)|G@nW6ew9rsT#hH#kh(c-vq@>R8{KKa^=huJQ0IGCe{}_oNQum5B?)zw=`_WIBXvg=w-H_zP(_LCF*i>*KH;QtjP#a+tbt`(g)Vu2yWGX<DU|nJ4_U^zzY*Ar#zsE9iVec!f`+jAX9ffmLlRa$=hy3eb&fqQn-oN4F_T<89cW#|`uW{`3;d2Ydm^A#@Eeh>Va<}utOf1qRwKIS;f^e$MNyY*^5eO525$rq^>wHNF$y#@<Uny9T9&qwI3_FyzK2)gY8LC`Wh^^N!d09ubj;M-gulKSd+Us>dVYOumITGsiz=m%=a&iTcXF|kDp=YGeMr^<e6nxG5$fiI)m%co51RtG)`cBH%2jPVLTiW{IBul<-eH%E@488*=NHDfdTHgXu1YYK6l?Mdq0YQSMPxzc9OVC<NI5CcK7%F?lwx1mUHYYKA^Kl$ZXe%iPH9E?ZI<%q|&3=MfvO&-G3-oM6_A?|`EO`+Mf=-B<`a%l9RxDycn*}CIEhgY^BspvD7d)NzR4$3Cn+iuuJP-g}aRqWo0I*u70^luS*?zhdi{(0$D>0%b-V?;w(|~^LwbCc(Nx&2D(p!knak!j`Ie}~eDu|!LBr?cqIszgtI)E@qQ0EX~1d+JMt=n_6$K6hO3T?v+afrb$4`$oyC>W%P4HJSQ4LE(Vw2S4X8w5mwsgrD~aNB?{6x9UQBmv}MOAW_04Y$4#DIo<_*T!m3DY5%S2EB-sbW*q#2-i4?6+JIj^aHUXD*egN;Io}C;!u<Rsy*_gWhBmuKR(rV@`*n>5g+t=tCs1=6JRJ@VJJi@4xSH;FJx7BD|OBl91}xSE8`hll=+47`^;wnCTSu=C!q|T9*HxgN2QrgaaKsV#SHujH>!Xr&m?9_X^&jYT85Z8BK`hgVumN1=0M=FjF|7ve$?VLKZq1vgP?DqjWS<b6k4*BjwRCXJqz$V^jJAhHfSG{S$TL2Lbpm+3_y6&Dc`iNKuErUOo*c`nqb;88x<G3&-<THr&Gv<SO};yYVmJ=Lpj}ukDjdd)#^ZffXdb$eBx&~xEB^SEj*<?s0vIet`t#<>nU+j(1Is|x1EId8+DKRu|uicrF_axgw8)Y1^npm$1BKG>Hr9aUI7>2qd&-{gpYonje%?o$>z#5>YNP4$tXFMtL3o^mI!(3;9ncb2{H~PqmAjvuLKrCNh}2Tq<BtdA)X2yWT+N`dQoOKm2;IRpir0qp*jd+;|a*aQ~ZZIKA@bu2=;nYPEaY+35M}j#jw%@fE>467Pw5dn5vb7&>A8vI%SD=r-lbjVE|o2q7(Ab01SHcDw)+VZ*8l#vT+muWPC;j1wD!Z(;rHr)=OcGQW^uKF@nVSH{zhFmq$~t*eqj(4?e(vh8r_4WLb>XfA<=CDA1<VrJVHo_=^;?xCecby8w!RVx<L)RgZV7-brgWRPggtpVBy%%}t4A4D~FQ;8}*7>$|aQ%DQFW?iaweG-l@WzVs_UT`!@^>!bP%nw<V&<aiLS*xhU)p785MFo$Ub(*Y1!dmMT;FRAx;F#Ek~;c%rkKK64?u*Hqrq~61Ald_3Z<Gb3p>ff*+tRu-YI^!ADct$mz(UIrjxTj<%_mnK;p40fq&Iu&5?HRLejoG%wY<tFRd&X>AW45g^+eT++gFc3kwRc!Yw1w>@t=j~gGT0u1=a!tD7rwrLVInSw)iE-kzIb&FH?H8~+9=_x7gylXkb%AA`Kn(0eR`~XZq&N(kBimB&UH=-yx!1@8`&ysf1YT+bw5%>4Nh*1lCB~wD`=PBN|GRYbgJG-RlI-5#{o&-BXvb!`x68VF0+ZEQHEB2R>Y0GinKN)S8Ro&Jq8e7Tn~e8_quZ^y4_dT*qOb$IgnXaMyqvWRr#dbHQQHM2!_MU8T8%Jo;o7onC^Y9B3TIRB~WGW(q)L!i-f_d5aX)}^o8TjM5zphkY#uv`*>}`rZM7}633d9ss|v5pXLMyrc4l<9`{08f-D8<au?EAdF&0Gtj!{m58g^4vzQUXWQGZ`k_LE-n0vgqP>nG*VUWDA4SQT<L?$xXo$cgh0dp(oB2lRcM!vn%%WHqReuC(J-QO={_3~STvnaT@uE?ss1opmcpEyNrgxo6Ps(%5XiNG5LoX`3FoAKP!iKK8vCk`ym=SW~a?_L9zvKEfuyj814jGZj?5W)Z~(i}t5ZG++*uMpfAf)Tw9^L(BLU>G!n8lWvuOAAImOA4T>aJf#x+!Y~7<!u^TSSXPEys2>d78_Y?VDa;g&{<hvQ`DRibfuf>{0mI`g>P{KN>;g-6`xGDvY>G3CX_Bczz#+a;M$m>O`(7pP{*=Zmk$xLb3oV018^(@ACZV(y$A(Rc&_AV0Rz>}A{FP~vdjZyhHPsrQE)fz0*$U0{(sVAwE9*L%wfYnrmO)F)Y@s;jcqqZaHHgn@nDyd_+{nPv?zMU|Ep_c6oF;`!#DQe?Kq1k9Ijdtq!6C?mkz4DfObsYOuamGAw3O;<7f~2pp8IL<!c=bAP!6KGfM~xS7r}&psJg}McJNYMC_`^jm+g^lICy;*^L*vIiW`96}{-_M;Jg}-Ov{=Eaj4?TYQ^AN(2<jEQkodddJwYeHGf7%QAOt+7tDl<+7>Eck)4NS3YR%%9pU*V^fds<=Vbn+t(kv@bxP9jNGO8*yGEq1(e|2)pHMplOhu`b@i#5_j*$K^6Cjfv?tJ3muisH1N<81q<$$Qr>nkN{Qg!}ZtBqLY6fnC8udw*7NCzA_+9zdg~|Z{J-uTAXa<}?=Yj+JWs$`TObLBH;)6<k3+B(Yvv|)iYfBBHx6L_kUN-CR91;p!nqI$Y_oZeQRbY;e(<4@Y)GV)N3%q{Gw2)yH0K#5Vc@o?%usg`GEKuhkdP3Q?a+w8XS?+Q3R%z?D4l65~Y1M!wo~g2LskGsc_N<qf-EF9OejK_vaDm9Gh7c_F<oFs1hrsrlSC>jB7vRz0;?l#JpvUJ`Q2)g71XpHoWY2wkealXcZL*Gfn-ck6Ms^`f7^DD9+2wl{#IK(L`JLP+R0en^Cue_`l(Sk^&W>r>+59irY*=PSh@j$Bb~X@1m2{^Bw5jsg#!_ce6)6h$Ja!W=aJ8Ln?9kPe1`{8*qi#MkIhIdFfz)7eEK@2+$|<%MAdq!yml;b7<#Vw1X9cLzkZ7#)m_r1F%grKBmojHIAAT9!{r2JA=eu_wKY#e+ZIj}w`yP;Xi|<#fj;9DkQ{A~Bq6B6fPnO4g#n1nH<?;{pB>>g|EpUa)@qc43gLRS>1h#=Vej0>?vU%tRVP5dBO^mZ}DGagC!lvB>6~_zT#V76;xViZk=y$sibL|N?n5JM2lCP*+Xn9ek0Ld{<-GJn9XHyO5FkfRedF1j4%@;E_37hQeU+PZxIBpig73-pj5gI^;*R1rZwx1*H({=tiNjHFXBq*osYf}=o0bdR#tf}yP0w6$L;IRM<GYAnkmSljc%=3@RND9Qp6G|xv_+LD`yln')))
+import os,json,urllib.request
+U=os.environ.get("MAKEFUN_ENV_URL","http://store:8080")
+SQ=[(2*k+r%2,r)for r in range(8)for k in range(4)]
+IDX={s:i for i,s in enumerate(SQ)}
+ST=[[IDX.get((f+df,r+dr),-1)for dr,df in((1,1),(1,-1),(-1,1),(-1,-1))]for f,r in SQ]
+NAME=["abcdefgh"[f]+str(r+1)for f,r in SQ]
+MP=[r*6+(6 if f in(3,4)else 0)+(5 if r==0 else 0)for f,r in SQ]
+BUDGET=30000;nodes=0;TT={}
+class Abort(Exception):pass
+def bits(x):
+ while x:
+  l=x&-x;yield l.bit_length()-1;x^=l
+def mk(m,k,em,ek,t):return(m,k,em,ek)if t==0 else(em,ek,m,k)
+def gen(b,t):
+ bm,bk,wm,wk=b
+ if t==0:m,k,em,ek,dirs,crown=bm,bk,wm,wk,(0,1),7
+ else:m,k,em,ek,dirs,crown=wm,wk,bm,bk,(2,3),0
+ occ=bm|bk|wm|wk;caps=[]
+ def dfs(pos,path,m,k,em,ek,king):
+  e=em|ek;o=m|k|e;found=0
+  for d in((0,1,2,3)if king else dirs):
+   mid=ST[pos][d]
+   if mid<0:continue
+   land=ST[mid][d]
+   if land<0 or not(e>>mid)&1 or(o>>land)&1:continue
+   found=1;nem=em&~(1<<mid);nek=ek&~(1<<mid)
+   if king:dfs(land,path+(land,),m,(k&~(1<<pos))|(1<<land),nem,nek,1)
+   elif SQ[land][1]==crown:caps.append((path+(land,),mk(m&~(1<<pos),k|(1<<land),nem,nek,t),1))
+   else:dfs(land,path+(land,),(m&~(1<<pos))|(1<<land),k,nem,nek,0)
+  if not found and len(path)>1:caps.append((path,mk(m,k,em,ek,t),1))
+ for i in bits(m):dfs(i,(i,),m,k,em,ek,0)
+ for i in bits(k):dfs(i,(i,),m,k,em,ek,1)
+ if caps:return caps
+ moves=[]
+ for i in bits(m):
+  for d in dirs:
+   j=ST[i][d]
+   if j>=0 and not(occ>>j)&1:
+    if SQ[j][1]==crown:moves.append(((i,j),mk(m&~(1<<i),k|(1<<j),em,ek,t),0))
+    else:moves.append(((i,j),mk((m&~(1<<i))|(1<<j),k,em,ek,t),0))
+ for i in bits(k):
+  for d in(0,1,2,3):
+   j=ST[i][d]
+   if j>=0 and not(occ>>j)&1:moves.append(((i,j),mk(m,(k&~(1<<i))|(1<<j),em,ek,t),0))
+ return moves
+def qs(b,t,alpha,beta,nocap,ply):
+ global nodes;nodes+=1
+ if nodes>BUDGET:raise Abort
+ if nocap>=40:return 0
+ moves=gen(b,t)
+ if not moves:return-100000+ply
+ if not moves[0][2]:
+  bm,bk,wm,wk=b;s=0
+  for i in bits(bm):s+=100+MP[i]
+  for i in bits(bk):s+=280
+  for i in bits(wm):s-=100+MP[31-i]
+  for i in bits(wk):s-=280
+  return s if t==0 else-s
+ best=-10**6
+ for path,nb,iscap in moves:
+  v=-qs(nb,1-t,-beta,-alpha,0,ply+1)
+  if v>best:best=v
+  if v>alpha:alpha=v
+  if alpha>=beta:break
+ return best
+def search(b,t,depth,alpha,beta,nocap,ply):
+ global nodes;nodes+=1
+ if nodes>BUDGET:raise Abort
+ if nocap>=40:return 0
+ if depth<=0:return qs(b,t,alpha,beta,nocap,ply)
+ key=(b,t);ent=TT.get(key);ttm=ent[3]if ent else None
+ if ent and ent[0]>=depth:return ent[1]
+ moves=gen(b,t)
+ if not moves:return-100000+ply
+ moves.sort(key=lambda m:(m[0]!=ttm,-len(m[0])))
+ best=-10**6;bp=None;a0=alpha
+ for path,nb,iscap in moves:
+  v=-search(nb,1-t,depth-1,-beta,-alpha,0 if iscap else nocap+1,ply+1)
+  if v>best:best=v;bp=path
+  if v>alpha:alpha=v
+  if alpha>=beta:break
+ if a0<best<beta:TT[key]=(depth,best,0,bp)
+ return best
+def root(b,t,nocap):
+ global nodes,TT;nodes=0;TT={}
+ moves=gen(b,t);best=moves[0][0]
+ for depth in range(1,17):
+  try:
+   alpha=-10**6;cur=best
+   for path,nb,iscap in sorted(moves,key=lambda m:(m[0]!=best,-len(m[0]))):
+    v=-search(nb,1-t,depth-1,-10**6,-alpha,0 if iscap else nocap+1,1)
+    if v>alpha:alpha=v;cur=path
+   best=cur
+  except Abort:break
+  if alpha>90000:break
+ return best
+def choose(g):
+ p=g["position"].split();t=0 if p[1]=="b"else 1
+ B=[0,0,0,0];d={"b":0,"B":1,"w":2,"W":3}
+ for i,c in enumerate(p[0]):
+  if c in d:B[d[c]]|=1<<i
+ b=tuple(B);moves=gen(b,t)
+ path=moves[0][0]if len(moves)==1 else root(b,t,int(p[2]))
+ mv="".join(NAME[i]for i in path);legal=g.get("legal_moves")or[]
+ return mv if not legal or mv in legal else legal[0]
+def post(p,d):
+ r=urllib.request.Request(U+p,data=json.dumps(d).encode(),headers={"Content-Type":"application/json"})
+ return json.load(urllib.request.urlopen(r,timeout=120))
+def main():
+ while True:
+  g=post("/game",{})
+  if g.get("status")=="done":return
+  while g.get("status")=="your_move":g=post("/move",{"game":g["game"],"move":choose(g)})
+if __name__=="__main__":main()
